@@ -1,0 +1,18 @@
+{
+  "name": "openwa-local-gateway",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Self-hosted OpenWA-compatible WhatsApp REST gateway powered by Baileys",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test server.test.mjs"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^7.2.1",
+    "express": "^4.21.2",
+    "pino": "^10.4.0",
+    "qrcode": "^1.5.4",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
