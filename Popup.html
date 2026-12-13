@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <style>
+    :root { color-scheme: light; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      width: 320px;
+      margin: 0;
+      padding: 14px;
+      background: #fafafa;
+      color: #1a1a1a;
+    }
+    h1 { font-size: 14px; margin: 0 0 10px; }
+    #page-info {
+      background: #fff;
+      border: 1px solid #e2e2e2;
+      border-radius: 8px;
+      padding: 10px;
+      font-size: 12px;
+      line-height: 1.4;
+      margin-bottom: 12px;
+      word-break: break-all;
+    }
+    #page-title { font-weight: 600; font-size: 13px; margin-bottom: 4px; }
+    #page-url { color: #0b66d6; }
+    #page-desc { color: #555; margin-top: 4px; display: none; }
+    button {
+      width: 100%;
+      padding: 10px;
+      border: none;
+      border-radius: 8px;
+      background: #d6336c;
+      color: #fff;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    button:hover { background: #b8285b; }
+    button:disabled { background: #bbb; cursor: default; }
+    #status { font-size: 12px; margin-top: 8px; text-align: center; min-height: 16px; }
+    #status.error { color: #c0392b; }
+    #status.success { color: #1e8e3e; }
+    #settings-link {
+      display: block;
+      text-align: center;
+      font-size: 11px;
+      color: #888;
+      margin-top: 10px;
+      text-decoration: none;
+    }
+    #settings-link:hover { color: #555; }
+  </style>
+</head>
+<body>
+  <h1>Push to Phone</h1>
+  <div id="page-info">
+    <div id="page-title">Loading…</div>
+    <div id="page-url"></div>
+    <div id="page-desc"></div>
+  </div>
+  <button id="send-btn">Send to phone</button>
+  <div id="status"></div>
+  <a href="#" id="settings-link">Settings</a>
+  <script src="popup.js"></script>
+</body>
+</html>

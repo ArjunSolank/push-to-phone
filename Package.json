@@ -1,0 +1,14 @@
+{
+  "name": "push-to-phone-wa-server",
+  "version": "1.0.0",
+  "description": "HTTP bridge from browser extension to WhatsApp via OpenWA",
+  "main": "wa-server.js",
+  "scripts": {
+    "start": "node wa-server.js"
+  },
+  "dependencies": {
+    "@open-wa/wa-automate": "^4.59.1",
+    "express": "^4.19.2",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
